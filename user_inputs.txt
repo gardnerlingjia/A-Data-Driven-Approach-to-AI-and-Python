@@ -1,0 +1,11 @@
+Transformational AI: Analyzing Ecommerce Large Datasets for Machine Learning
+Completed by: Lingjia Gardner
+—————————————-
+
+Question 1: Integer, string, boolean as data types. There are 10 columns
+Question 2: there are the first 5 rows of the DataFrame shown
+Question 3: there are 10 rows of review with head and with display options (max_columns width max_colwidth) shown
+Question 4: the metadata dataset is more structured to read. there are relationships of products and review
+Question 5: .dtype, review function, lookup function, metadata, .head
+Question 6: lower price higher quantity
+Question 7: products with the lower prices were reviewed most
